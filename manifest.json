@@ -1,0 +1,208 @@
+{
+  "schema": 1,
+  "project": "xray-geodata",
+  "version": "v2027.01.02.532887266991",
+  "built_at": "2027-01-02T11:08:12Z",
+  "manager_commit": "8c1fd6d24227fbdfbc3e1571114964b5219cf2c9",
+  "generator": {
+    "repo": "github.com/evgenyzh/xray-geodata-build",
+    "path": ".",
+    "revision": "46eec4292a7732fa91eb945c9117df536d168420",
+    "input_sha256": "d0a081a329208a84b766964eea76cb97532e858be3c412e8dd68962f16269006"
+  },
+  "manager_inputs": {
+    "sha256": "a8623e4ce4c5e89f0f5214b1a83f3a19992cc197b09d80145da00eb88269ce23",
+    "files": 119,
+    "runtime_repo_commit": "f9fed511d9405ad4d01bc5453672402b3b7babe1"
+  },
+  "toolchain": {
+    "go": "go1.26.10",
+    "python": "3.14.4"
+  },
+  "sources": [
+    {
+      "fetched_at": "2027-01-02T11:08:08Z",
+      "license": "community list (no explicit license)",
+      "lines": 487,
+      "name": "community-antifilter-download",
+      "notes": "live list; source=live; sha256 pins this build",
+      "path": "work/src/antifilter-domains.lst",
+      "role": "ru-blocked",
+      "sha256": "d229599750b528e032554acfb3a62641f21ceabf99c47e8299c03f52148906f9",
+      "size": 7371,
+      "url": "https://community.antifilter.download/list/domains.lst"
+    },
+    {
+      "fetched_at": "2027-01-02T11:08:08Z",
+      "license": "GPL-3.0",
+      "lines": 206257,
+      "name": "runetfreedom-category-ads-all",
+      "notes": "upstream category-ads-all; source=live; live list",
+      "path": "work/src/category-ads-all.txt",
+      "role": "geosite-source",
+      "sha256": "a3d3c0bd41239802054c3619398ff904355aa8cb14c424cb9be1e6be72d13375",
+      "size": 5784478,
+      "url": "https://raw.githubusercontent.com/runetfreedom/russia-blocked-geosite/release/category-ads-all.txt"
+    },
+    {
+      "fetched_at": "2027-01-02T11:08:08Z",
+      "license": "GPL-3.0",
+      "name": "runetfreedom-geoip",
+      "notes": "upstream geoip.dat; source=live; filtered to locked categories",
+      "path": "work/src/geoip-upstream.dat",
+      "role": "geoip",
+      "sha256": "c53e9080b827427004284bc445b1d451a99cb68eec17e29c74c2633f81099a1c",
+      "size": 18327118,
+      "url": "https://raw.githubusercontent.com/runetfreedom/russia-blocked-geoip/release/geoip.dat"
+    },
+    {
+      "commit": "9cad4889b6f1c51bd84cb8a0d95dbc1a992251a4",
+      "fetched_at": "2027-01-02T11:08:08Z",
+      "license": "MIT",
+      "lines": 135,
+      "name": "v2fly-category-media-ru-blocked",
+      "notes": "media list snapshot from pinned v2fly tree",
+      "path": "work/src/category-media-ru-blocked.txt",
+      "role": "ru-blocked",
+      "sha256": "4f4ac4d21bc94470217742d4fb646c57036c674d9fa1edafe634ba577ac87743",
+      "size": 1846,
+      "url": "https://github.com/v2fly/domain-list-community/blob/9cad4889b6f1c51bd84cb8a0d95dbc1a992251a4/data/category-media-ru-blocked"
+    },
+    {
+      "commit": "9cad4889b6f1c51bd84cb8a0d95dbc1a992251a4",
+      "fetched_at": "2027-01-02T11:08:08Z",
+      "immutable": true,
+      "license": "MIT",
+      "name": "v2fly-domain-list-community",
+      "notes": "builder (go) + data/ tree; tarball sha256 pinned",
+      "path": "work/src/v2fly-domain-list-community-9cad4889b6f1c51bd84cb8a0d95dbc1a992251a4.tar.gz",
+      "role": "builder",
+      "sha256": "19c4908eba98f869065beff50affc19a572de2cf96bf7d32a4de243c63765a47",
+      "size": 349907,
+      "url": "https://codeload.github.com/v2fly/domain-list-community/tar.gz/9cad4889b6f1c51bd84cb8a0d95dbc1a992251a4"
+    }
+  ],
+  "categories": {
+    "geosite": {
+      "avito": 5,
+      "bestbuy": 82,
+      "bing": 40,
+      "category-ads-all": 206257,
+      "category-ai-!cn": 205,
+      "category-ai-chat-!cn": 205,
+      "category-anticensorship": 126,
+      "category-browser-!cn": 36,
+      "category-cdn-!cn": 195,
+      "category-dev": 668,
+      "category-ecommerce-ru": 201,
+      "category-entertainment": 2149,
+      "category-gov-ru": 145,
+      "category-media-ru-blocked": 132,
+      "category-orgs": 122,
+      "category-porn": 6660,
+      "category-public-tracker": 431,
+      "category-retail-ru": 82,
+      "category-ru": 1144,
+      "category-speedtest": 328,
+      "category-us": 2619,
+      "category-web-archive": 18,
+      "cisco": 121,
+      "discord": 28,
+      "epicgames": 33,
+      "facebook": 397,
+      "google": 964,
+      "mailru": 298,
+      "meta": 554,
+      "openai": 25,
+      "ozon": 63,
+      "redhat": 2,
+      "ru-blocked": 562,
+      "steam": 61,
+      "telegram": 21,
+      "twitter": 24,
+      "vk": 52,
+      "wildberries": 114,
+      "yandex": 155,
+      "youtube": 178,
+      "zoom": 3
+    },
+    "geoip": {
+      "cloudflare": 917,
+      "cloudfront": 249,
+      "facebook": 124,
+      "fastly": 95,
+      "google": 6733,
+      "private": 28,
+      "ru": 25476,
+      "telegram": 12,
+      "twitter": 20,
+      "us": 249351
+    }
+  },
+  "summary": {
+    "geosite_categories": 41,
+    "geosite_rules": 225505,
+    "geoip_categories": 10,
+    "geoip_rules": 283005,
+    "ru_blocked_rules": 562,
+    "must_have_domains": 185
+  },
+  "curation": [
+    {
+      "path": "curation/category-us.txt",
+      "sha256": "884d3bb615b03076d595fdd87586197e702f11192e80b411a012bd1190d11779",
+      "size": 694
+    },
+    {
+      "path": "curation/extra.txt",
+      "sha256": "6de85265d3a7a1e614bd049f690fe81c6a8dca3e649ed850be56d12901468306",
+      "size": 1186
+    },
+    {
+      "path": "curation/libraries.txt",
+      "sha256": "90b63ee5eddd15e5816d8cc28108eea1c87b25007bf9dae308156f87b1e25635",
+      "size": 602
+    },
+    {
+      "path": "curation/must-have.txt",
+      "sha256": "ebbae9c9ceb698b93d4f5b87951d42bfd738b94f43e836067d3da1064f13377e",
+      "size": 2653
+    },
+    {
+      "path": "curation/trackers.txt",
+      "sha256": "e2dc5741159446fe557a6d3a76b77adbe85bac70e62ecff41ca7b44cf1c1692b",
+      "size": 182
+    },
+    {
+      "path": "curation/deny/README.md",
+      "sha256": "8940ec358e59c03daf00b3299e8ffad2364deb9f7a6f02d37c0c0ad64433769a",
+      "size": 1714
+    },
+    {
+      "path": "curation/deny/gambling.txt",
+      "sha256": "d81860f7273e1b74388969ae37f2360b0588038663d0d17001e6ca4a1b1fc76d",
+      "size": 824
+    }
+  ],
+  "artifacts": {
+    "geosite.dat": {
+      "sha256": "857ab9bd54e9d0bf1f5158ebe91d27d532182051f483a72348b0f63a71cde55e",
+      "size": 5774413,
+      "categories": 41,
+      "rules": 225505
+    },
+    "geoip.dat": {
+      "sha256": "8102aefe66c3b190affe6a3b1f5bfc03a4bf0bbf228766232f3acf6fd8974669",
+      "size": 4422750,
+      "categories": 10,
+      "rules": 283005
+    }
+  },
+  "test": {
+    "status": "ok",
+    "xray_version": "Xray 26.3.27 (Xray, Penetrates Everything.) d2758a0 (go1.26.1 linux/amd64)",
+    "exit_code": 0,
+    "config_categories": 51,
+    "skipped": false
+  }
+}
